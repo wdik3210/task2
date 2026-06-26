@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.Form1.resources
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.Properties.Resources.resources
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\temp\temp\bin\Debug\temp.exe.config
+C:\Users\Админ\source\repos\temp\temp\bin\Debug\temp.exe
+C:\Users\Админ\source\repos\temp\temp\bin\Debug\temp.pdb
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.exe
+C:\Users\Админ\source\repos\temp\temp\obj\Debug\temp.pdb

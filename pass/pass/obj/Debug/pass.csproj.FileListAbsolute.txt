@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\pass\pass\bin\Debug\pass.exe.config
+C:\Users\Админ\source\repos\pass\pass\bin\Debug\pass.exe
+C:\Users\Админ\source\repos\pass\pass\bin\Debug\pass.pdb
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.Form1.resources
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.Properties.Resources.resources
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.exe
+C:\Users\Админ\source\repos\pass\pass\obj\Debug\pass.pdb
